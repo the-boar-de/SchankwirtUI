@@ -1,0 +1,60 @@
+
+@* Page Description:
+
+    This Page is a template
+
+*@
+
+@* page header *@
+@page "/Roles"
+@inject ApiService Api
+@inject IWebHostEnvironment Env
+@namespace Interface
+
+@* page body *@
+<PageTitle>@PublicVariables._PagetitleRoles</PageTitle>
+
+<MudText Typo="Typo.h2">@PublicVariables._titleRoles</MudText>
+<MudPaper Class="pa-16 ma-2" Square="true">
+
+    <MudGrid>
+        <MudItem xs="12" sm="6" md="4">
+            <MudCheckBox @bind-Value="Label_CheckBox[2]" Label="Default" TriState="true"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2[0].value" Label=@Label_CheckBox2[0].Checkboxname TriState="true"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="4">
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="4">
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+        </MudItem>
+    </MudGrid>
+</MudPaper>
+
+
+
+
+
+
+
+@* Code Region*@
+@code {
+
+
+    
+    public bool?[] Label_CheckBox { get; set; } = [true, true, false];
+
+    public buttonstruc[] Label_CheckBox2 { get; set; } =
+    [
+        new buttonstruc{value = null, Checkboxname = "Label_CheckBox2"}
+    ];
+    public bool Label_CheckBox3 { get; set; } = false;
+}

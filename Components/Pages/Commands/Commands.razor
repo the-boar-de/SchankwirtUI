@@ -1,0 +1,56 @@
+@* Page Description:
+
+    This Page is a template
+
+*@
+
+@* page header *@
+@page "/Commands"
+
+@* Use Import *@
+@inject ApiService Api
+@inject IWebHostEnvironment Env
+@namespace Interface
+
+
+
+@* page body *@
+<PageTitle>@PublicVariables._PagetitleCommands</PageTitle>
+
+<MudButton Variant="Variant.Filled">Default</MudButton>
+<MudButton Variant="Variant.Filled" Color="Color.Primary">Primary</MudButton>
+<MudButton Variant="Variant.Filled" Color="Color.Secondary">Secondary</MudButton>
+<MudButton Variant="Variant.Filled" Disabled="true">Disabled</MudButton>
+
+
+
+<MudGrid>
+    <MudItem xs="12" sm="6">
+        <MudButton Variant="Variant.Filled">Default</MudButton>
+    </MudItem>
+    <MudItem xs="12" sm="6">
+        <MudButton Variant="Variant.Filled" Color="Color.Primary">Primary</MudButton>
+    </MudItem>
+    <MudItem xs="12" sm="6">
+        <MudPaper Class="d-flex align-center justify-center mud-width-full py-8">xs=12 sm=6</MudPaper>
+    </MudItem>
+    <MudItem xs="6" sm="3">
+        <MudButton Variant="Variant.Filled" Color="Color.Secondary">Secondary</MudButton>
+    </MudItem>
+    <MudItem xs="6" sm="3">
+        <MudButton Variant="Variant.Filled" Disabled="true">Disabled</MudButton>
+    </MudItem>
+    <MudItem xs="6" sm="3">
+        <MudPaper Class="d-flex align-center justify-center mud-width-full py-8">xs=6 sm=3</MudPaper>
+    </MudItem>
+    <MudItem xs="6" sm="3">
+        <MudPaper Class="d-flex align-center justify-center mud-width-full py-8">xs=6 sm=3</MudPaper>
+    </MudItem>
+</MudGrid>
+
+
+@* Code Region*@
+@code
+{
+    
+}

@@ -15,5 +15,9 @@ public struct DataStruct
     string additional_name;
     
 }
-
+public struct buttonstruc
+{
+    public bool? value { get; set; } 
+    public string Checkboxname{ get; set; } 
+}
 }

@@ -1,50 +1,54 @@
+@* Page Description:
+
+    This Page is a template
+
+*@
+
+@* page header *@
 @using NavigationContext = MudBlazor.NavigationContext
 @inherits LayoutComponentBase
 @inject IJSRuntime JS
 @rendermode InteractiveServer
 
-@code
-{
-    PublicVariables pubvar = new PublicVariables();
-}
-
+@* page body *@
 <MudThemeProvider @bind-IsDarkMode="@_isDarkMode" Theme="_theme" />
 <MudDialogProvider/>
 <MudSnackbarProvider/>
 <MudLayout>
-@*Top bar*@
-<MudAppBar Color="Color.Primary" Fixed="false">
-    @*  <MudIconButton Icon="@(_isDarkMode ? Icons.Material.Filled.LightMode : Icons.Material.Filled.DarkMode)"
+    @*Top bar*@
+    <MudAppBar Color="Color.Primary" Fixed="false">
+        @*  <MudIconButton Icon="@(_isDarkMode ? Icons.Material.Filled.LightMode : Icons.Material.Filled.DarkMode)"
                    Color="Color.Inherit"
                    OnClick="Toggle"/>*@
-    <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start" OnClick="@ToggleDrawer" />
-    <MudSpacer/>
-    <MudIconButton Icon="@Icons.Custom.Brands.GitHub" Color="Color.Inherit" OnClick="@Github"/>
-</MudAppBar>
-@* Side bar *@
+        <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start" OnClick="@ToggleDrawer" />
+        <MudSpacer/>
+        <MudIconButton Icon="@Icons.Custom.Brands.GitHub" Color="Color.Inherit" OnClick="@Github"/>
+    </MudAppBar>
+    @* Side bar *@
     <MudDrawer @bind-Open="@_open"
                Overlay="false"
                Elevation="1"
                Variant="@DrawerVariant.Temporary">
         <MudDrawerHeader>
-            <MudText Typo="Typo.h6">@pubvar._title</MudText>
+            <MudText Typo="Typo.h6">@PublicVariables._PagetitleHome</MudText>
         </MudDrawerHeader>
         <MudNavMenu>
             <Sidebar/>
         </MudNavMenu>
     </MudDrawer>
 
-@* Main Content*@
-<MudMainContent>
-    @* Mud Content *@
+    @* Main Content*@
+    <MudMainContent>
+        @* Mud Content *@
         <MudContainer MaxWidth="MaxWidth.Large" Class="mt-4">
             @Body
         </MudContainer>
-</MudMainContent> 
+    </MudMainContent> 
 </MudLayout>
+
+@* Code Region*@
 @code
 {
-
     //Mudthem
     private MudTheme _theme = new();
     //DarkMode
@@ -52,23 +56,15 @@
     private void Toggle() => _isDarkMode = !_isDarkMode;
     //Side bar
     private bool _open = false;
-
     private void ToggleDrawer()
     {
         _open = !_open;
     } 
-    
     //Button Top bar
     //Github
-    private static readonly string _githubLink = "https://github.com/the-boar-de/SchankwirtUI";
-
     private  async Task Github()
     {
-        await JS.InvokeVoidAsync("open", _githubLink, "_blank");
-
+        await JS.InvokeVoidAsync("open", PublicVariables._githubLink, "_blank");
     }
-
-
-    
 }
 

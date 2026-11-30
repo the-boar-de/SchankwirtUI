@@ -1,17 +1,10 @@
-﻿@page "/"
-@inject ApiService Api
-@inject IWebHostEnvironment Env
+﻿@* Page Description:
 
-@code
-{
-    PublicVariables pubvar = new PublicVariables();
-}
-<PageTitle>@pubvar._title</PageTitle>
+    This Page is a template
 
-<h1>Home</h1>
+*@
 
-<pre>@Hometext</pre>
-
+@* preinstruction code *@
 @code {
     private string? Hometext;
 
@@ -21,3 +14,18 @@
         Hometext = File.ReadAllText(path);
     }
 }
+
+@* page header *@
+@page "/"
+@inject ApiService Api
+@inject IWebHostEnvironment Env
+
+@* page body *@
+<PageTitle>@PublicVariables._PagetitleHome</PageTitle>
+
+<MudText Typo="Typo.h2">@PublicVariables._titleHome</MudText>
+
+<pre>@Hometext</pre>
+
+
+

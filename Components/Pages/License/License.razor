@@ -1,14 +1,22 @@
+@* Page Description:
+
+    The License Page of the Project
+
+*@
+@* page header *@
 @page "/License"
+@* Use Import *@
 @inject IWebHostEnvironment Env
 
-
-
-<PageTitle>License</PageTitle>
+@* page body *@
+<PageTitle>@PublicVariables._PagetitleLicense</PageTitle>
 
 <h1>License</h1>
 
 <pre>@licenseText</pre>
 
+
+@* Code Region*@
 @code {
     private string? licenseText;
 

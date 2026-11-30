@@ -1,7 +1,7 @@
 using SchankwirtUI.Components;
 using MudBlazor.Services;
 
-var Url = "http://localhost:8080/";
+var Url = "http://0.0.0.0:8080/";
 
 var builder = WebApplication.CreateBuilder(args);
 // register server to UI
