@@ -15,33 +15,35 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="309934f9-e653-42ed-b3ab-93b4771b176a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Components/CodeComponents/publicvariables.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Components/CodeComponents/Functions/Functions.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.SchankwirtUI.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SchankwirtUI.dir/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Interface/InterfaceStruct.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Components/CodeComponents/Interface/InterfaceStruct.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Layout/MainLayout.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Layout/MainLayout.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Pages/Commands/Commands.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Pages/Commands/Commands.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Pages/Home/Home.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Pages/Home/Home.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Pages/License/License.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Pages/License/License.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Pages/Pages.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Components/CodeComponents/Pages.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Components/CodeComponents/Interface/InterfaceStruct.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Components/CodeComponents/Interface/InterfaceStruct.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Components/CodeComponents/publicvariables.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Components/CodeComponents/publicvariables.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Components/Pages/Roles/Roles.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Pages/Roles/Roles.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Pages/Settings/Setting.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Pages/Settings/Setting.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/Template.razor" beforeDir="false" afterPath="$PROJECT_DIR$/Components/Template.razor" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Components/publicvariables.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Program.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI" beforeDir="false" afterPath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.staticwebassets.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.staticwebassets.endpoints.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.staticwebassets.runtime.json" beforeDir="false" afterPath="$PROJECT_DIR$/bin/Debug/net10.0/SchankwirtUI.staticwebassets.runtime.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.csproj.FileListAbsolute.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/SchankwirtUI.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/apphost" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/apphost" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/compressed/clu3y6n3py-{0}-cd06xom9c5-cd06xom9c5.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/compressed/v8vj13gxk1-{0}-vmftroxvhh-vmftroxvhh.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/rbcswa.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/rbcswa.dswa.cache.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/ref/SchankwirtUI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/ref/SchankwirtUI.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/refint/SchankwirtUI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/refint/SchankwirtUI.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/rpswa.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/rpswa.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.build.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.build.endpoints.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.build.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.build.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.build.json.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.build.json.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.development.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/net10.0/staticwebassets.development.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/SchankwirtUI.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/obj/SchankwirtUI.csproj.nuget.dgspec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/project.nuget.cache" afterDir="false" />
     </list>
@@ -70,10 +72,9 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$USER_HOME$/.nuget/NuGet/NuGet.Config" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Components/CodeComponents/Functions/Functions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Components/CodeComponents/publicvariables.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Components/Layout/Sidebar.razor" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Components/Pages/Pages.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Components/publicvariables.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -82,61 +83,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="false" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000105857833471" />
-      <entry key="S2" value="1.3510295274648658" />
-      <entry key="S5" value="2.906572773305238" />
-      <entry key="S10" value="4.626380611488427" />
-      <entry key="S30" value="8.877423663356339" />
-      <entry key="S60" value="12.623351091021043" />
-      <entry key="M2" value="17.400748631613748" />
-      <entry key="M5" value="31.74449821960265" />
-      <entry key="M10" value="49.624895662883624" />
-      <entry key="M15" value="64.61492740673441" />
-      <entry key="M30" value="115.28262513303356" />
-      <entry key="H1" value="224.56789176490201" />
-      <entry key="H2" value="397.7306885266403" />
-      <entry key="H4" value="598.6415762556247" />
-      <entry key="D1" value="934.7269634268034" />
-      <entry key="W1" value="1021.3907847218512" />
+      <entry key="MS100" value="1.0000000000000326" />
+      <entry key="MS500" value="1.0020080348185585" />
+      <entry key="S2" value="1.212886486125355" />
+      <entry key="S5" value="1.6866824083945908" />
+      <entry key="S10" value="2.820492140988633" />
+      <entry key="S30" value="8.76368634787793" />
+      <entry key="S60" value="15.263200206231046" />
+      <entry key="M2" value="22.022832139473234" />
+      <entry key="M5" value="34.75901534431194" />
+      <entry key="M10" value="59.98128970639526" />
+      <entry key="M15" value="83.40092976817388" />
+      <entry key="M30" value="140.6207389336842" />
+      <entry key="H1" value="245.60240089781863" />
+      <entry key="H2" value="436.09517467978907" />
+      <entry key="H4" value="692.0957327629609" />
+      <entry key="D1" value="1180.465512228637" />
+      <entry key="W1" value="1316.180378359892" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.603342619712731E-19" />
-      <entry key="MS500" value="2.3824763477824746E-4" />
-      <entry key="S2" value="0.1501317829059128" />
-      <entry key="S5" value="0.6667938972850023" />
-      <entry key="S10" value="1.174218559698979" />
-      <entry key="S30" value="2.170091146327203" />
-      <entry key="S60" value="2.9301985997996973" />
-      <entry key="M2" value="3.983025686880669" />
-      <entry key="M5" value="6.303902323749382" />
-      <entry key="M10" value="8.559366419309919" />
-      <entry key="M15" value="10.297663659627865" />
-      <entry key="M30" value="16.019362219815857" />
-      <entry key="H1" value="28.72359252569532" />
-      <entry key="H2" value="50.67666429456203" />
-      <entry key="H4" value="78.7668060748085" />
-      <entry key="D1" value="129.80982393496654" />
-      <entry key="W1" value="143.5137794549459" />
+      <entry key="MS100" value="1.1552478240914028E-25" />
+      <entry key="MS500" value="1.0350091413225826E-5" />
+      <entry key="S2" value="0.07211273954788999" />
+      <entry key="S5" value="0.5136759740056517" />
+      <entry key="S10" value="1.1194005290177025" />
+      <entry key="S30" value="2.3652313137186085" />
+      <entry key="S60" value="3.030897769157747" />
+      <entry key="M2" value="3.5964700629128337" />
+      <entry key="M5" value="5.403126603281085" />
+      <entry key="M10" value="8.081898017338156" />
+      <entry key="M15" value="9.937887173160018" />
+      <entry key="M30" value="13.95253148066798" />
+      <entry key="H1" value="22.870155437833372" />
+      <entry key="H2" value="43.125133533682956" />
+      <entry key="H4" value="74.74399863078733" />
+      <entry key="D1" value="142.4474362437302" />
+      <entry key="W1" value="162.32724341335492" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.004128976720942891" />
-      <entry key="MS500" value="0.3337521438994662" />
-      <entry key="S2" value="1.2199974665943212" />
-      <entry key="S5" value="3.350666013633123" />
-      <entry key="S10" value="5.58430397247202" />
-      <entry key="S30" value="10.854266322314407" />
-      <entry key="S60" value="15.404632274920123" />
-      <entry key="M2" value="21.275217437387006" />
-      <entry key="M5" value="37.972770194610575" />
-      <entry key="M10" value="58.12994850748325" />
-      <entry key="M15" value="74.8686028970142" />
-      <entry key="M30" value="131.26861390058792" />
-      <entry key="H1" value="253.26133500476337" />
-      <entry key="H2" value="448.3796225292158" />
-      <entry key="H4" value="677.3863146616733" />
-      <entry key="D1" value="1064.530660603125" />
-      <entry key="W1" value="1164.9035960713393" />
+      <entry key="MS100" value="0.009752582413293846" />
+      <entry key="MS500" value="0.3964638591367841" />
+      <entry key="S2" value="0.9540366191626635" />
+      <entry key="S5" value="1.7916286831834285" />
+      <entry key="S10" value="3.487831554836709" />
+      <entry key="S30" value="10.753217143393584" />
+      <entry key="S60" value="18.028445024079705" />
+      <entry key="M2" value="25.451661164637798" />
+      <entry key="M5" value="40.066745734199884" />
+      <entry key="M10" value="67.99530322766043" />
+      <entry key="M15" value="93.2833656047641" />
+      <entry key="M30" value="154.53395900131605" />
+      <entry key="H1" value="268.44150492260894" />
+      <entry key="H2" value="479.1926715541289" />
+      <entry key="H4" value="766.8165965195711" />
+      <entry key="D1" value="1322.905820163663" />
+      <entry key="W1" value="1478.5064676187424" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -225,7 +226,8 @@
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="reworked main layout&#10;added darkmode&#10;added sidebar" />
-    <option name="LAST_COMMIT_MESSAGE" value="reworked main layout&#10;added darkmode&#10;added sidebar" />
+    <MESSAGE value="reworked main page and Program.cs" />
+    <option name="LAST_COMMIT_MESSAGE" value="reworked main page and Program.cs" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

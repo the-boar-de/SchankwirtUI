@@ -26,5 +26,13 @@ namespace SchankwirtUI
        //Links 
        public static readonly string _githubLink = "https://github.com/the-boar-de/SchankwirtUI";
         
+       
+       //Roles Sections
+       public static readonly string _PageDescription = "This Page is for setting up The Roles that can be crated";
+       public static readonly string _RoleGeneral = "General Category Permissions";
+       public static readonly string _Membership = "Membership Permissions";
+       public static readonly string TextChannel = "Text Channel Permissions";
+       public static readonly string _VoiceChannel = "Voice Channel Permissions";
+
     }
 }

@@ -165,8 +165,6 @@
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/hrjyd32iiz-{0}-h1s4sie4z3-h1s4sie4z3.gz
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/e927pxkc3m-{0}-63fj8s7r0e-63fj8s7r0e.gz
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/1ghvlo3gzs-{0}-0j3bgjxly4-0j3bgjxly4.gz
-/home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/clu3y6n3py-{0}-cd06xom9c5-cd06xom9c5.gz
-/home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/v8vj13gxk1-{0}-vmftroxvhh-vmftroxvhh.gz
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/staticwebassets.build.json
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/staticwebassets.build.json.cache
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/staticwebassets.development.json
@@ -182,3 +180,5 @@
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/ckk69hgvvz-{0}-it5vdhzlk4-it5vdhzlk4.gz
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/zwpyrfif2e-{0}-it5vdhzlk4-it5vdhzlk4.gz
 /home/chris/Files/Projekte/Schankwirt/SchankwirtUI/bin/Debug/net10.0/global.json
+/home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/clu3y6n3py-{0}-whefm3rrpu-whefm3rrpu.gz
+/home/chris/Files/Projekte/Schankwirt/SchankwirtUI/obj/Debug/net10.0/compressed/v8vj13gxk1-{0}-kyitu4x8cy-kyitu4x8cy.gz

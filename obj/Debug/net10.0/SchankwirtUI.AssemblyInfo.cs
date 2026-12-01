@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchankwirtUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70363fe3273ef01037126db43c906e9900368af7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d4c684cd7c4a6f96e5451a30a27d21125484cca")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchankwirtUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchankwirtUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
