@@ -19,7 +19,8 @@
 
 
 <MudPaper Class="pa-16 ma-2" Square="true">
-    <MudText>@GetState()</MudText>
+
+    <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.General]</MudText>
     <MudGrid>
         <MudItem xs="12" sm="6" md="4">
             <MudCheckBox @bind-Value="Label_CheckBox[2]" Label="Default" TriState="true"></MudCheckBox>
@@ -28,12 +29,23 @@
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
         </MudItem>
         
+        <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.Membership]</MudText>
         <MudItem xs="12" sm="6" md="4">
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
         </MudItem>
+
+        <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.TextChannel]</MudText>
+        <MudItem xs="12" sm="6" md="4">
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+        </MudItem>
+
+        <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.VoiceChannel]</MudText>
         <MudItem xs="12" sm="6" md="4">
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
             <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
@@ -52,33 +64,50 @@
 @* Code Region*@
 @code {
 
+#region Public
 
-    
-    public bool?[] Label_CheckBox { get; set; } = [true, true, false];
 
-    public checkboxstruct[] Label_CheckBox2 { get; set; } =
+
+
+#endregion
+//--------------------------------------------
+#region General Permissions
+
+    public checkboxstruct[] GeneralPermissions { get; set; } =
     [
-        new checkboxstruct{value = null, Checkboxname = "Label_CheckBox2"}
+        // 
+        new checkboxstruct{value = false, 
+        Checkboxname =PublicVariables._PermissionGroupName,
+        buttonid = (int)RolePermission.None
+        },
+        //
+        new checkboxstruct{value = null, 
+        Checkboxname = "Label_CheckBox2"
+        },
+
     ];
-    public bool Label_CheckBox3 { get; set; } = false;
 
 
 
-    public string GetState()
-    {
-        string state = "";
-        if (Label_CheckBox2[0].value == true)
-        {
-            state=  "1";
+#endregion
+//--------------------------------------------
+#region Membership Permissions
 
-        }else if (Label_CheckBox2[0].value == false)
-        {
-            state = "0";
-        }else if (Label_CheckBox2[0].value == null)
-        {
-            state = "null";
-        }
-        return state;
-    }
-    
+
+
+
+#endregion
+//--------------------------------------------
+#region Text Channel Permissions
+
+
+
+#endregion
+//--------------------------------------------
+#region Voice Channel Permissions
+
+
+
+
+#endregion
 }
