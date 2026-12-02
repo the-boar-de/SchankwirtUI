@@ -17,9 +17,10 @@ public struct DataStruct
 }
 public struct checkboxstruct
 {
-    public bool? value { get; set; } 
+    public bool value { get; set; } 
     public string Checkboxname{ get; set; } 
     
-    public int buttonid { get; set; }
+    public int PermissionGroupID {get; set;}
+    public int PermissionID { get; set; }
 }
 }
