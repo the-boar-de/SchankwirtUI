@@ -20,7 +20,7 @@ public struct checkboxstruct
     public bool value { get; set; } 
     public string Checkboxname{ get; set; } 
     
-    public int PermissionGroupID {get; set;}
+    public PermissionGroups PermissionGroupID {get; set;}
     public int PermissionID { get; set; }
 }
 }

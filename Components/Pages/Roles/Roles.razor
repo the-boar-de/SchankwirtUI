@@ -10,101 +10,183 @@
 @inject ApiService Api
 @inject IWebHostEnvironment Env
 @namespace Interface
+@implements IDisposable
 
+@code
+{
+#region Pre Instructions
+    const int arrysize = 100;
+    private checkboxstruct[] Permissions { get; set; } = new checkboxstruct[arrysize];
+    
+    protected override async Task OnInitializedAsync()
+    {
+        PermissionGroups group = PermissionGroups.Empty;
+        //Generel
+        for ( int i = (int)RolePermission.Empty; i <= (int)RolePermission.Administrator; i++)
+        {
+            Permissions[i].value = false;
+            Permissions[i].Checkboxname = PublicVariables._PermissionName[i];
+            Permissions[i].PermissionGroupID = group;
+            Permissions[i].PermissionID = i;
+            switch (i)
+            {
+            case (int)RolePermission.ViewChannels:
+                group = PermissionGroups.General;
+                continue;
+            case (int)RolePermission.CreateInvite:
+                group = PermissionGroups.Membership;
+                continue;
+            case (int)RolePermission.SendMessagesandCreatePosts:
+                group = PermissionGroups.TextChannel;
+                continue;
+            case (int)RolePermission.Connect:
+                group = PermissionGroups.VoiceChannel;
+                continue;
+            case (int)RolePermission.UseApplicationCommands:
+                group = PermissionGroups.AppPermissions;
+                continue;
+            case (int)RolePermission.RequestToSpeak:
+                group = PermissionGroups.StageChannelPermissions;
+                continue;
+            case (int)RolePermission.CreateEvents:
+                group = PermissionGroups.EventPermissions;
+                continue;
+            case (int)RolePermission.Administrator:
+                group = PermissionGroups.AdvancedPermissionm;
+                continue;
+            }
 
+        }
+        
+        _ = RuntimeLigic();
+        await base.OnInitializedAsync();
+    }
+#endregion
+}
 @* page body *@
 <PageTitle>@PublicVariables._PagetitleRoles</PageTitle>
-
 <MudText Typo="Typo.h2">@PublicVariables._titleRoles</MudText>
 
-
+<MudText Typo="Typo.h2">@resultnumber</MudText>
 <MudPaper Class="pa-16 ma-2" Square="true">
+<MudGrid>
+        @*General*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionName[(int)PermissionGroups.General]</MudText>
+            @for (int a = (int)RolePermission.ViewChannels; a < (int)RolePermission.ManageServer; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
+        </MudItem>
+        @*Membership*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.Membership]</MudText>
+            @for (int a = (int)RolePermission.CreateInvite; a <= (int)RolePermission.TimeoutMembers; a++)
 
-    <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.General]</MudText>
-    <MudGrid>
-        <MudItem xs="12" sm="6" md="4">
-            <MudCheckBox @bind-Value="Label_CheckBox[2]" Label="Default" TriState="true"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2[0].value" Label=@Label_CheckBox2[0].Checkboxname TriState="true"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
         </MudItem>
-        
-        <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.Membership]</MudText>
+        @*Text Channel*@  
         <MudItem xs="12" sm="6" md="4">
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.TextChannel]</MudText>
+            @for (int a = (int)RolePermission.SendMessagesandCreatePosts; a <= (int)RolePermission.CreatePolls; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
         </MudItem>
+        @*voice Channel*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.VoiceChannel]</MudText>
+            @for (int a = (int)RolePermission.Connect; a <= (int)RolePermission.SetVoiceChannelStatus; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
+        </MudItem>
+        @*Apps Permissions*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.AppPermissions]</MudText>
+            @for (int a = (int)RolePermission.UseApplicationCommands; a <= (int)RolePermission.UseExternalApps; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
+        </MudItem>
+        @*Stage Channel Permissions*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.StageChannelPermissions]</MudText>
+            @for (int a = (int)RolePermission.RequestToSpeak; a <= (int)RolePermission.RequestToSpeak; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
+        </MudItem>
+        @*Event Permisions*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.EventPermissions]</MudText>
+            @for (int a = (int)RolePermission.CreateEvents; a <= (int)RolePermission.ManagEvents; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
 
-        <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.TextChannel]</MudText>
-        <MudItem xs="12" sm="6" md="4">
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
+            }
         </MudItem>
+        @*Advanced Permissions*@
+        <MudItem xs="12" sm="6" md="4">
+            <MudText Typo="Typo.h3">@PublicVariables._PermissionGroupName[(int)PermissionGroups.AdvancedPermissionm]</MudText>
+            @for (int a = (int)RolePermission.Administrator; a <= (int)RolePermission.Administrator; a++)
+            {
+                <MudCheckBox @bind-Value="@Permissions[@a].value" Label="@Permissions[@a].Checkboxname"></MudCheckBox>
+            }
+        </MudItem>
+</MudGrid>
 
-        <MudText>@PublicVariables._PermissionGroupName[PermissionGroups.VoiceChannel]</MudText>
-        <MudItem xs="12" sm="6" md="4">
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-            <MudCheckBox @bind-Value="Label_CheckBox2" Label="Default"></MudCheckBox>
-        </MudItem>
-    </MudGrid>
+
+   
+
+
+
 </MudPaper>
-
-
-
-
-
 
 
 @* Code Region*@
 @code {
 
-#region Public
+#region Runtime Instruction
 
+private int counter;
+private readonly PeriodicTimer timer = new(TimeSpan.FromSeconds(1));
+private readonly CancellationTokenSource cts = new();
+private int resultnumber = 1;
 
+private async Task RuntimeLigic()
+{
+    try
+    {
+        while (await timer.WaitForNextTickAsync(cts.Token))
+        {
+            counter++;
+            // hier deine zyklische Aufgabe
+            foreach (checkboxstruct i in Permissions)
+            {
+                if (i.value == true)
+                {
+                    var temp = resultnumber;
+                    resultnumber = temp + i.PermissionID;
+                }
+            }
+            await InvokeAsync(StateHasChanged);
+        }
+    }
 
+    catch (OperationCanceledException)
+    {
+    }
+}
 
-#endregion
-//--------------------------------------------
-#region General Permissions
-
-    public checkboxstruct[] GeneralPermissions { get; set; } =
-    [
-        // 
-        new checkboxstruct{value = false, 
-        Checkboxname =PublicVariables._PermissionGroupName,
-        buttonid = (int)RolePermission.None
-        },
-        //
-        new checkboxstruct{value = null, 
-        Checkboxname = "Label_CheckBox2"
-        },
-
-    ];
-
-
-
-#endregion
-//--------------------------------------------
-#region Membership Permissions
-
-
-
-
-#endregion
-//--------------------------------------------
-#region Text Channel Permissions
-
-
-
-#endregion
-//--------------------------------------------
-#region Voice Channel Permissions
+public void Dispose()
+{
+    cts.Cancel();
+    timer.Dispose();
+    cts.Dispose();
+}
 
 
 

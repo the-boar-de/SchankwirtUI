@@ -14,9 +14,9 @@ public enum RolePermission
         CreateInvite,
         ChangeNickname,
         ManagerNicknames,
-       Kick, ApproveandRejectMembers,
-       BanMemebers,
-       TimeoutMembers,
+        KickApproveandRejectMembers,
+        BanMemebers,
+        TimeoutMembers,
      //Text Channel
        SendMessagesandCreatePosts,
        SendMessagesinThreadsandPosts,
@@ -60,7 +60,7 @@ public enum RolePermission
       //Advanced Permissions
         Administrator
 }
-enum PermissionGroups
+public enum PermissionGroups
 {
     Empty,
     General,
